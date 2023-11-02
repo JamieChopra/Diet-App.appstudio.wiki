@@ -16,7 +16,7 @@ To start the design of the Dieting Application, the outlined goals and visualiza
 
 This basic draft for design and goal outline were then refined, starting with the design the application draw.io was utilized to create wire frames for the three application UI pages as shown below needed to fulfill the requirements of the Diet Application:
 
-![Wireframes]https://github.com/JamieChopra/Diet-App.appstudio/blob/main/Writeup/UIWireframes.png
+![Wireframes](https://github.com/JamieChopra/Diet-App.appstudio/blob/main/Writeup/UIWireframes.png)
 
 The goals for the application were also refactored and organised and ordered based upon their priority to the app’s functionality, each goal was given a deadline and as displayed below the information was formatted using excel.
 
@@ -83,6 +83,8 @@ It accomplishes this adaptiveness by utilizing CSS and its border properties to 
 ![AdaptiveCSS](https://github.com/JamieChopra/Diet-App.appstudio/blob/main/Writeup/AdaptiveCSS.png)
 
 The Unique Selling Point of this application is its utilization of Harris-Benedict formula as unlike other Dieting Applications in which you are required to input a daily calorie allowance, this application takes input of an end users Weight, Height and Age and calculates a calorie allowance for the end users based specifically around the end users inputted characteristics.
+
+# Evaluation
 
 Overall, this written report has demonstrated the structured design process required prior to developing an application by utilizing tools including draw.io to create a UI prototype of the application and Excel to outline the step-by-step process of goals and deadlines to retain a structured development process.
 
